@@ -23,9 +23,15 @@ module.exports = {
 					{ name: 'Split', value: 'Split' },
 					{ name: 'Summit', value: 'Summit' },
 					{ name: 'Sunset', value: 'Sunset' },
-				)),
+				))
+		.addBooleanOption(option =>
+			option.setName('playoffs')
+				.setDescription('Whether the week has playoffs or not.')
+				.setRequired(false)),
 	async execute(interaction) {
 		const map = interaction.options.getString('map');
+
+		const playoffs = interaction.options.getBoolean('playoffs');
 
 		const tz = new Intl.DateTimeFormat('en-US', {
 			timeZone: 'Europe/Berlin',
@@ -66,7 +72,7 @@ module.exports = {
 				{
 					answer_id: 5,
 					poll_media: {
-						text: '(Match) Sunday 7PM'
+						text: `(${playoffs ? 'Playoffs' : 'Match'}) Sunday 7PM`
 					}
 				},
 			],
