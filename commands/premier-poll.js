@@ -19,6 +19,7 @@ module.exports = {
 					{ name: 'Fracture', value: 'Fracture' },
 					{ name: 'Haven', value: 'Haven' },
 					{ name: 'Icebox', value: 'Icebox' },
+					{ name: 'Lotus', value: 'Lotus' },
 					{ name: 'Pearl', value: 'Pearl' },
 					{ name: 'Split', value: 'Split' },
 					{ name: 'Summit', value: 'Summit' },
